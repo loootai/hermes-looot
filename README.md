@@ -13,12 +13,12 @@ This repository is a portable [Agent Plugins v1](https://agent-plugins.org) pack
 ### Option 1: the plugin (MCP server and skills)
 
 ```bash
-hermes plugins install loootai/hermes-looot --no-enable
+hermes plugins install looot --no-enable
 hermes plugins enable looot
 hermes gateway restart   # only if you run the messaging gateway
 ```
 
-Once the plugin is in the Hermes plugin catalog you can use `hermes plugins install looot` instead.
+This installs the reviewed version from the Hermes plugin catalog and needs Hermes 0.21.6 or newer. To get the latest commit of this repository instead, run `hermes plugins install loootai/hermes-looot --no-enable`.
 
 On the first looot tool call Hermes prints an authorization link. Open it, sign in at looot.ai, pick the organization to bill, and click Connect. Hermes stores the token under `~/.hermes/mcp-tokens/` and refreshes it. To sign in again later, run `hermes mcp login looot`.
 
